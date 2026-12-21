@@ -1,0 +1,8 @@
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/hello.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/myHello.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/edit_cache.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/rebuild_cache.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/list_install_components.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/install.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/install/local.dir
+/home/ubu/work/bazel-hello/src/build/CMakeFiles/install/strip.dir

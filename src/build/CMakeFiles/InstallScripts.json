@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubu/work/bazel-hello/src/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

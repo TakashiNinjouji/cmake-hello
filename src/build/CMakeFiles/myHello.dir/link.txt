@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/myHello.dir/link.d CMakeFiles/myHello.dir/main.c.o -o myHello  libhello.a
